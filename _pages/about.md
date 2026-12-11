@@ -31,7 +31,7 @@ I'm a 28Fall applicant from Hong Kong, studying at Fudan University. My research
 
 **BAE: Machine Translation Evaluation Beyond Semantic Adequacy**  
 <ins>Ching Wing Kwok</ins>\*, Yichen Lu\*, Yuxuan Wang, Beining Zhang, Wei Dai, Jiaen Liu, Bo Li, Yixu Huang, Bingxi Zhao, Jie Min, Shucheng Fang, Chen Chen  
-arXiv 2026. [[arXiv]](https://arxiv.org/pdf/2612.15964) [[GitHub]](https://github.com/SeleiXi/BAE) [[Website]](https://bae.seleixi.com) [[HuggingFace]](https://huggingface.co/seleixi/BAE)
+[[arXiv]](https://arxiv.org/pdf/2612.15964) [[GitHub]](https://github.com/SeleiXi/BAE) [[Website]](https://bae.seleixi.com) [[HuggingFace]](https://huggingface.co/seleixi/BAE)
 
 **ViDove: A Translation Agent System with Multimodal Context and Memory-Augmented Reasoning**  
 Yichen Lu\*, Wei Dai\*, Jiaen Liu\*, <ins>Ching Wing Kwok</ins>\*, Zongheng Wu\*, Xudong Xiao, Ao Sun, Sheng Fu, Jianyuan Zhan, Yian Wang, Takatomo Saito, Sicheng Lai  
