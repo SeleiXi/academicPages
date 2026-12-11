@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I'm a year 2 undergraduate student from Hong Kong, studying at Fudan University. My research interests mainly focus on agentic AI and LLM memory.
+I'm a 28Fall applicant from Hong Kong, studying at Fudan University. My research interests mainly focus on agentic AI and LLM memory.
 
 <!-- During my studies at Fudan University, I gained valuable research experience as an intern at the Fudan Natural Language Processing Lab, where I had the privilege of being mentored by Prof. Xipeng Qiu. -->
 
@@ -28,6 +28,10 @@ I'm a year 2 undergraduate student from Hong Kong, studying at Fudan University.
 \* denotes co-first authors
 
 <!-- $^\dagger$ denotes corresponding author/main advisor -->
+
+**BAE: Machine Translation Evaluation Beyond Semantic Adequacy**  
+<ins>Ching Wing Kwok</ins>\*, Yichen Lu\*, Yuxuan Wang, Beining Zhang, Wei Dai, Jiaen Liu, Bo Li, Yixu Huang, Bingxi Zhao, Jie Min, Shucheng Fang, Chen Chen  
+arXiv 2026. [[arXiv]](https://arxiv.org/pdf/2612.15964) [[GitHub]](https://github.com/SeleiXi/BAE) [[Website]](https://bae.seleixi.com) [[HuggingFace]](https://huggingface.co/seleixi/BAE)
 
 **ViDove: A Translation Agent System with Multimodal Context and Memory-Augmented Reasoning**  
 Yichen Lu\*, Wei Dai\*, Jiaen Liu\*, <ins>Ching Wing Kwok</ins>\*, Zongheng Wu\*, Xudong Xiao, Ao Sun, Sheng Fu, Jianyuan Zhan, Yian Wang, Takatomo Saito, Sicheng Lai  
@@ -61,25 +65,21 @@ Each year, 500 students are selected from over 120 universities nationwide with 
 
 An award established by Fudan University to recognize students who have made contributions in the field of open source.
 
-**October Excellent Student Award - Honor Track（十月评优优秀学生荣誉创新试点获得者）(2024)**
-
-Recognized for outstanding academic performance and innovative contributions during the October evaluation period
-
 # Open Source Contributions
 
-**Obsidian LiveSync** (11,000+ stars)  
+**DeepTutor** (66,000+ stars)  
+15 contributions. DeepTutor is an open-source framework for lifelong personalized tutoring.  
+[[GitHub]](https://github.com/HKUDS/DeepTutor)
+
+**Obsidian LiveSync** (13,000+ stars)  
 2nd-ranked contributor and active contributor. Obsidian LiveSync is a popular plugin for real-time synchronization of Obsidian vaults.  
 [[GitHub]](https://github.com/vrtmrz/obsidian-livesync)
-
-**codex-mobile** (700+ stars)  
-26 contributions, 3rd-ranked contributor. A mobile client for OpenAI Codex.  
-[[GitHub]](https://github.com/aeewws/codex-mobile)
 
 **CodexOnAnyDevices** (100+ stars)  
 Repository owner. A project enabling Codex usage across various devices.  
 [[GitHub]](https://github.com/SeleiXi/CodexOnAnyDevices)
 
-**OpenTreeHole + DanXi-Dev** (600+ stars combined)  
+**OpenTreeHole + DanXi-Dev** (650+ stars combined)  
 Served as a core maintainer of OpenTreeHole and DanXi-Dev, whose team maintains a leading campus service application at Fudan University with over 10,000 monthly active users. Contributed to backend development, PR review, server maintenance, and AI agent development.  
 [[OpenTreeHole]](https://github.com/OpenTreeHole) [[DanXi-Dev]](https://github.com/DanXi-Dev) [[Website]](https://danxi.fduhole.com/) [[App Store]](https://apps.apple.com/us/app/%E6%97%A6%E6%8C%9E-%E5%A4%8D%E6%97%A6%E5%A4%A7%E5%AD%A6%E6%A0%A1%E5%9B%AD%E5%8A%A9%E6%89%8B/id1568629997) [[Play Store]](https://play.google.com/store/apps/details?id=io.github.danxi_dev.dan_xi&hl=zh&pli=1)
 
